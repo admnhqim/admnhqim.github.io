@@ -14,8 +14,8 @@
   <header>
     <nav class="navbar">
       <div class="nav-brand">
-        <!-- Official UTM Faculty of Computing Logo (unmodified proportions & colors) -->
         <img src="LOGOUTM.png" alt="UTM Faculty of Computing Logo" class="faculty-logo">
+        <a href="#home" class="logo">Portfolio<span>.</span></a>
       </div>
       <ul class="nav-links">
         <li><a href="#home">Home</a></li>
@@ -36,7 +36,7 @@
       </div>
       <h1>Hi, I'm <span class="highlight">Adam Nur Haqim</span></h1>
       <h2>Data Engineer &amp; Developer</h2>
-      <p>Building data pipelines, full-stack applications, and creative solutions.</p>
+      <p class="hero-subtitle">Building data pipelines, full-stack applications, and creative solutions.</p>
       <div class="hero-buttons">
         <a href="#projects" class="btn btn-primary">View Projects</a>
         <a href="#contact" class="btn btn-secondary">Contact Me</a>
@@ -46,147 +46,146 @@
 
   <!-- About Me Section -->
   <section id="about" class="section">
-    <h2 class="section-title">About Me</h2>
+    <div class="section-frame">
+      <h2 class="section-title">About Me</h2>
 
-    <div class="about-container">
-      <!-- Left Column: Narrative Background -->
-      <div class="about-text">
-        <p>
-          I am a <strong>Data Engineering undergraduate at Universiti Teknologi Malaysia (UTM)</strong> with an analytical foundation built during my physical science studies at <strong>Pusat Asasi Sains, Universiti Malaya (PASUM)</strong> and secondary education at <strong>MRSM Kuala Kubu Bharu</strong>.
-        </p>
-        <p>
-          My academic journey is centered on leveraging data to solve complex problems—from designing database architectures and automated workflows to applying quantitative logic. Beyond code, I value proactive execution and teamwork, constantly seeking opportunities to lead and make a tangible impact on community initiatives.
-        </p>
-        <p>
-          My leadership experience spans from managing student activities and event operations during my secondary school years to executing university-wide publicity campaigns and coordinating athletic teams.
-        </p>
-      </div>
-
-      <!-- Right Column: Leadership & Core Strengths -->
-      <div class="about-highlights">
-        <!-- Leadership Card -->
-        <div class="highlight-card">
-          <h3>Leadership &amp; Operations</h3>
-          <ul>
-            <li><strong>Publicity &amp; Multimedia Lead:</strong> Managed social media strategies, digital promotional content, and graphic branding for campus events.</li>
-            <li><strong>Sports Team Management:</strong> Coordinated player logistics, match strategies, and team operations during university championships.</li>
-            <li><strong>Student Leadership (MRSM):</strong> Led student initiatives, organized batch activities, and fostered team discipline across academic and co-curricular programs.</li>
-          </ul>
+      <div class="about-container">
+        <!-- Left Column: Narrative Background -->
+        <div class="about-text">
+          <p>
+            I am a <a href="#experience" class="inline-link">Data Engineering undergraduate</a> at <strong>Universiti Teknologi Malaysia (UTM)</strong> with an analytical foundation built during my physical science studies at <strong>Pusat Asasi Sains, Universiti Malaya (PASUM)</strong> and secondary education at <strong>MRSM Kuala Kubu Bharu</strong>.
+          </p>
+          <p>
+            My academic journey focuses on leveraging data to build pipelines, database architectures, and computational systems.
+          </p>
+          <p>
+            Beyond code, I am deeply committed to teamwork and proactive leadership—from university media publicity to organizing athletic team operations.
+          </p>
         </div>
 
-        <!-- Technical Card -->
-        <div class="highlight-card">
-          <h3>Technical &amp; Analytical Focus</h3>
-          <ul>
-            <li><strong>Data Infrastructure:</strong> Pipeline design, database systems (SQL/NoSQL), and computational logic.</li>
-            <li><strong>Quantitative Methodologies:</strong> Statistical inference, mathematical modeling, and structured problem solving.</li>
-          </ul>
+        <!-- Right Column: Leadership & Core Strengths -->
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <h3>Leadership &amp; Operations</h3>
+            <ul>
+              <li><strong>Publicity &amp; Multimedia Lead:</strong> Directed campus media strategies, promotional campaigns, and digital branding.</li>
+              <li><strong>Sports Team Management:</strong> Managed operations, logistics, and tournament strategies for college athletes.</li>
+              <li><strong>Student Leadership (MRSM):</strong> Led student-run initiatives, batch activities, and peer programs.</li>
+            </ul>
+          </div>
+
+          <div class="highlight-card">
+            <h3>Technical &amp; Analytical Focus</h3>
+            <ul>
+              <li><strong>Data Infrastructure:</strong> Pipeline engineering, SQL/NoSQL databases, and analytical workflows.</li>
+              <li><strong>Quantitative Logic:</strong> Statistical inference, mathematical modeling, and algorithmic problem-solving.</li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Skills Section -->
-  <section id="skills" class="section alt-bg">
-    <h2 class="section-title">Skills &amp; Technologies</h2>
-    <div class="skills-grid">
-      <div class="skill-card"><i class="fa-brands fa-python"></i> Python</div>
-      <div class="skill-card"><i class="fa-brands fa-js"></i> JavaScript</div>
-      <div class="skill-card"><i class="fa-brands fa-html5"></i> HTML / CSS</div>
-      <div class="skill-card"><i class="fa-solid fa-database"></i> SQL / Databases</div>
-      <div class="skill-card"><i class="fa-brands fa-git-alt"></i> Git / GitHub</div>
-      <div class="skill-card"><i class="fa-solid fa-chart-line"></i> Data Analytics</div>
+  <section id="skills" class="section">
+    <div class="section-frame">
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <div class="skills-grid">
+        <div class="skill-pill"><i class="fa-brands fa-python"></i> <span>Python</span></div>
+        <div class="skill-pill"><i class="fa-brands fa-js"></i> <span>JavaScript</span></div>
+        <div class="skill-pill"><i class="fa-brands fa-html5"></i> <span>HTML / CSS</span></div>
+        <div class="skill-pill"><i class="fa-solid fa-database"></i> <span>SQL / Databases</span></div>
+        <div class="skill-pill"><i class="fa-brands fa-git-alt"></i> <span>Git / GitHub</span></div>
+        <div class="skill-pill"><i class="fa-solid fa-chart-line"></i> <span>Data Analytics</span></div>
+      </div>
     </div>
   </section>
 
   <!-- Projects Section -->
   <section id="projects" class="section">
-    <h2 class="section-title">Featured Projects</h2>
-    <div class="projects-grid">
-      <div class="project-card">
-        <h3>Project Title 1</h3>
-        <p>Short description of your project, tech stack used, and key features implemented.</p>
-        <div class="project-tags">
-          <span>Python</span> <span>SQL</span>
+    <div class="section-frame">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Project Title 1</h3>
+          <p>Short description of your project, tech stack used, and key features implemented.</p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Pipelines</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/admnhqim" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#projects"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
         </div>
-        <div class="project-links">
-          <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
-          <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-        </div>
-      </div>
 
-      <div class="project-card">
-        <h3>Project Title 2</h3>
-        <p>Short description of your project, tech stack used, and key features implemented.</p>
-        <div class="project-tags">
-          <span>HTML/CSS</span> <span>JavaScript</span>
-        </div>
-        <div class="project-links">
-          <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
-          <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+        <div class="project-card">
+          <h3>Project Title 2</h3>
+          <p>Short description of your project, tech stack used, and key features implemented.</p>
+          <div class="project-tags">
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+            <span>Web</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/admnhqim" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#projects"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Experience / Education Section -->
-  <section id="experience" class="section alt-bg">
-    <h2 class="section-title">Experience &amp; Education</h2>
-    <div class="timeline">
-      <!-- 1. Degree -->
-      <div class="timeline-item">
-        <h3>Bachelor of Computer Science (Data Engineering) with Honours</h3>
-        <span class="timeline-institution">Universiti Teknologi Malaysia (UTM)</span> |
-        <span class="timeline-date">2026 - Present</span>
-        <p>
-          Pursuing an undergraduate degree focused on designing, building, and optimizing data infrastructure, pipelines, and analytical systems.
-        </p>
-        <ul class="timeline-list">
-          <li><strong>Core Focus:</strong> Data Engineering, Database Systems, Software Engineering, Object-Oriented Programming, and Data Structures &amp; Algorithms.</li>
-          <li>Building expertise in big data architectures, data processing pipelines, SQL/NoSQL databases, and analytical tools.</li>
-        </ul>
-      </div>
+  <section id="experience" class="section">
+    <div class="section-frame">
+      <h2 class="section-title">Experience &amp; Education</h2>
+      <div class="edu-list">
+        <div class="edu-row">
+          <div class="edu-left">
+            <span class="edu-dot"></span>
+            <div>
+              <h3>Bachelor of Computer Science (Data Engineering) with Honours</h3>
+              <p class="edu-org">Universiti Teknologi Malaysia (UTM)</p>
+            </div>
+          </div>
+          <span class="edu-date">2026 - Present</span>
+        </div>
 
-      <!-- 2. PASUM -->
-      <div class="timeline-item">
-        <h3>Foundation in Physical Science</h3>
-        <span class="timeline-institution">Pusat Asasi Sains, Universiti Malaya (PASUM)</span> |
-        <span class="timeline-date">2025 - 2026</span>
-        <p>
-          Completed foundation studies with a strong core in computational logic, higher mathematics, and scientific research methodology.
-        </p>
-        <ul class="timeline-list">
-          <li><strong>Core Coursework:</strong> Computer Science, Mathematics, Statistics, Physics, and Chemistry.</li>
-          <li>Gained hands-on experience in structured programming concepts, mathematical modeling, and statistical analysis.</li>
-        </ul>
-      </div>
+        <div class="edu-row">
+          <div class="edu-left">
+            <span class="edu-dot"></span>
+            <div>
+              <h3>Foundation in Physical Science</h3>
+              <p class="edu-org">Pusat Asasi Sains, Universiti Malaya (PASUM)</p>
+            </div>
+          </div>
+          <span class="edu-date">2025 - 2026</span>
+        </div>
 
-      <!-- 3. SPM -->
-      <div class="timeline-item">
-        <h3>Pure Science Stream (SPM)</h3>
-        <span class="timeline-institution">MRSM Kuala Kubu Bharu</span> |
-        <span class="timeline-date">2020 - 2024</span>
-        <p>
-          Completed secondary education in the Pure Science stream with a strong foundation in analytical problem-solving and scientific discipline.
-        </p>
-        <ul class="timeline-list">
-          <li><strong>Core Focus:</strong> Physics, Chemistry, Biology, and Additional Mathematics.</li>
-          <li>Developed practical laboratory techniques, scientific data observation, and structured quantitative problem-solving skills.</li>
-        </ul>
+        <div class="edu-row">
+          <div class="edu-left">
+            <span class="edu-dot"></span>
+            <div>
+              <h3>Pure Science Stream (SPM)</h3>
+              <p class="edu-org">MRSM Kuala Kubu Bharu</p>
+            </div>
+          </div>
+          <span class="edu-date">2020 - 2024</span>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="section">
-    <h2 class="section-title">Get In Touch</h2>
-    <div class="contact-content">
-      <p>Feel free to reach out via email or connect with me on social platforms.</p>
-      <div class="social-links">
-        <a href="https://github.com/admnhqim" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/adam-nur-haqim-abdul-mutalib-a25518445" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-        <a href="mailto:adamnurhaqima@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-      </div>
+  <section id="contact" class="section contact-section">
+    <h2 class="section-title centered-title">Get In Touch</h2>
+    <p class="contact-sub">Feel free to reach out via email or connect with me on social platforms.</p>
+    <div class="social-links">
+      <a href="https://github.com/admnhqim" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/adam-nur-haqim-abdul-mutalib-a25518445" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="mailto:adamnurhaqima@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
     </div>
   </section>
 
