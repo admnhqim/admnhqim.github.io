@@ -374,3 +374,129 @@ html, body {
     font-size: 2.2rem;
   }
 }
+/* =========================================
+   Smart & Aesthetic Portfolio Polish
+   ========================================= */
+
+:root {
+  --bg-primary: #060b14;       /* Deep obsidian-navy base */
+  --bg-elevated: #0d1627;      /* Slightly lifted surface */
+  --glass-bg: rgba(13, 22, 39, 0.72);
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-accent: rgba(56, 189, 248, 0.45);
+  --accent-primary: #38bdf8;   /* Crisp sky-cyan accent */
+  --accent-glow: rgba(56, 189, 248, 0.18);
+  --text-primary: #f1f5f9;
+  --text-muted: #94a3b8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.08), transparent 40%),
+    radial-gradient(circle at 85% 30%, rgba(14, 165, 233, 0.06), transparent 45%);
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* Frosted Glass Navbar */
+.navbar,
+header {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background-color: var(--glass-bg);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+/* Subtle underline hover effect on nav links */
+.nav-links a {
+  position: relative;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--text-primary);
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent-primary);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Section Heading Polish */
+.section-title {
+  position: relative;
+  display: inline-block;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 52px;
+  height: 3px;
+  margin-top: 0.45rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent-primary), transparent);
+}
+
+/* Interactive Card & Timeline Lift */
+.highlight-card,
+.timeline-item {
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.85), rgba(9, 15, 29, 0.92));
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-primary);
+  border-radius: 10px;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.highlight-card:hover,
+.timeline-item:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-accent);
+  border-left-color: var(--accent-primary);
+  box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.65), 0 0 20px var(--accent-glow);
+}
+
+/* Keep UTM Faculty Logo clean, crisp, and proportional */
+.faculty-logo {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+}
