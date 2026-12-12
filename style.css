@@ -378,34 +378,36 @@ html, body {
    Smart & Aesthetic Portfolio Polish
    ========================================= */
 
+/* =========================================
+   Theme: Royal Indigo & Cyan Aurora
+   ========================================= */
+
 :root {
-  --bg-primary: #060b14;       /* Deep obsidian-navy base */
-  --bg-elevated: #0d1627;      /* Slightly lifted surface */
-  --glass-bg: rgba(13, 22, 39, 0.72);
-  --border-subtle: rgba(148, 163, 184, 0.14);
+  --bg-primary: #080c16;         /* Deep midnight navy */
+  --bg-elevated: #0d1424;        /* Dark slate navy surface */
+  --glass-bg: rgba(13, 20, 36, 0.75);
+  --border-subtle: rgba(56, 189, 248, 0.12);
   --border-accent: rgba(56, 189, 248, 0.45);
-  --accent-primary: #38bdf8;   /* Crisp sky-cyan accent */
-  --accent-glow: rgba(56, 189, 248, 0.18);
+  --border-indigo: rgba(99, 102, 241, 0.35);
+  --accent-primary: #38bdf8;     /* Electric cyan */
+  --accent-secondary: #6366f1;   /* Royal indigo */
+  --accent-glow: rgba(56, 189, 248, 0.16);
+  --indigo-glow: rgba(99, 102, 241, 0.14);
   --text-primary: #f1f5f9;
   --text-muted: #94a3b8;
-}
-
-html {
-  scroll-behavior: smooth;
 }
 
 body {
   background-color: var(--bg-primary);
   background-image:
-    radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.08), transparent 40%),
-    radial-gradient(circle at 85% 30%, rgba(14, 165, 233, 0.06), transparent 45%);
+    radial-gradient(circle at 12% 18%, rgba(56, 189, 248, 0.08), transparent 45%),
+    radial-gradient(circle at 88% 72%, rgba(99, 102, 241, 0.08), transparent 50%);
   color: var(--text-primary);
-  letter-spacing: -0.01em;
 }
 
-/* Custom sleek scrollbar */
+/* Custom Sleek Scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 7px;
 }
 
 ::-webkit-scrollbar-track {
@@ -413,7 +415,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.25);
+  background: rgba(56, 189, 248, 0.25);
   border-radius: 999px;
 }
 
@@ -421,17 +423,19 @@ body {
   background: var(--accent-primary);
 }
 
-/* Frosted Glass Navbar */
+/* Frosted Glass Navigation Bar */
 .navbar,
 header {
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   background-color: var(--glass-bg);
   border-bottom: 1px solid var(--border-subtle);
-  transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 
-/* Subtle underline hover effect on nav links */
+.logo span {
+  color: var(--accent-primary);
+}
+
 .nav-links a {
   position: relative;
   color: var(--text-muted);
@@ -449,7 +453,7 @@ header {
   bottom: -4px;
   width: 0;
   height: 2px;
-  background-color: var(--accent-primary);
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
   border-radius: 999px;
   transition: width 0.25s ease;
 }
@@ -458,31 +462,28 @@ header {
   width: 100%;
 }
 
-/* Section Heading Polish */
-.section-title {
-  position: relative;
-  display: inline-block;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-}
-
+/* Section Heading Underline */
 .section-title::after {
-  content: "";
-  display: block;
-  width: 52px;
-  height: 3px;
-  margin-top: 0.45rem;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--accent-primary), transparent);
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary), transparent);
 }
 
-/* Interactive Card & Timeline Lift */
+/* Outer Framed Section Container */
+#about .about-container {
+  background: linear-gradient(155deg, rgba(13, 20, 36, 0.78), rgba(8, 12, 22, 0.92));
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 1.75rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+/* Highlight Cards & Timeline Items */
 .highlight-card,
 .timeline-item {
-  background: linear-gradient(145deg, rgba(15, 23, 42, 0.85), rgba(9, 15, 29, 0.92));
-  border: 1px solid var(--border-subtle);
-  border-left: 3px solid var(--accent-primary);
+  background: linear-gradient(150deg, rgba(15, 24, 44, 0.9), rgba(9, 14, 26, 0.96));
+  border: 1px solid var(--border-indigo);
   border-radius: 10px;
+  padding: 1.25rem 1.4rem;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35), 0 0 16px var(--indigo-glow);
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -490,11 +491,14 @@ header {
 .timeline-item:hover {
   transform: translateY(-3px);
   border-color: var(--border-accent);
-  border-left-color: var(--accent-primary);
-  box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.65), 0 0 20px var(--accent-glow);
+  box-shadow: 0 14px 30px -8px rgba(0, 0, 0, 0.75), 0 0 22px var(--accent-glow);
 }
 
-/* Keep UTM Faculty Logo clean, crisp, and proportional */
+.highlight-card h3 {
+  color: var(--text-primary);
+}
+
+/* Keep UTM Faculty Logo unmodified in color and proportions */
 .faculty-logo {
   height: 38px;
   width: auto;
