@@ -8,34 +8,38 @@ window.addEventListener('scroll', () => {
   }
 });
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. Interactive Reflection Tabs inside each Project Card
-  const tabButtons = document.querySelectorAll(".ref-tab");
+  // 1. Project Switcher (01 vs 02)
+  const switchButtons = document.querySelectorAll(".proj-switch-btn");
+  const consoles = document.querySelectorAll(".project-console");
 
-  tabButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-      const reflectionContainer = button.closest(".project-reflection");
-      const targetId = button.getAttribute("data-target");
+  switchButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetId = btn.getAttribute("data-project");
 
-      if (!reflectionContainer || !targetId) return;
+      switchButtons.forEach((b) => b.classList.remove("active"));
+      consoles.forEach((c) => c.classList.remove("active"));
 
-      reflectionContainer
-        .querySelectorAll(".ref-tab")
-        .forEach((btn) => btn.classList.remove("active"));
-
-      reflectionContainer
-        .querySelectorAll(".ref-panel")
-        .forEach((panel) => panel.classList.remove("active"));
-
-      button.classList.add("active");
-
-      const targetPanel = reflectionContainer.querySelector(`#${targetId}`);
-      if (targetPanel) {
-        targetPanel.classList.add("active");
+      btn.classList.add("active");
+      const targetConsole = document.getElementById(targetId);
+      if (targetConsole) {
+        targetConsole.classList.add("active");
       }
     });
   });
 
-  // 2. Highlight Active Nav Link on Scroll
+  // 2. Interactive Reflection Accordion Drawers
+  const accTriggers = document.querySelectorAll(".acc-trigger");
+
+  accTriggers.forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const item = trigger.closest(".acc-item");
+      if (item) {
+        item.classList.toggle("open");
+      }
+    });
+  });
+
+  // 3. Highlight Active Nav Link on Scroll
   const sections = document.querySelectorAll("section[id]");
   const navLinks = document.querySelectorAll(".nav-links a[href^='#']");
 
