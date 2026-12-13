@@ -107,223 +107,189 @@
 
       <div class="projects-stack">
 
-        <!-- PROJECT 1: Assignment 1 - Talk 1: Creative Thinking -->
-        <article class="project-card">
-          <div class="project-header">
-            <div class="project-title-group">
-              <span class="status-dot"></span>
-              <h3>ASSIGNMENT 1 · TALK 1: CREATIVE THINKING</h3>
+     <!-- Projects Section (Interactive Console & Accordion Layout) -->
+  <section id="projects" class="section">
+    <div class="section-frame">
+      <div class="projects-top-bar">
+        <div>
+          <h2 class="section-title" style="margin-bottom: 0.25rem;">Featured Projects</h2>
+          <p class="section-subtitle">Select an SCST1133 deliverable below to inspect artifacts and reflections.</p>
+        </div>
+
+        <!-- Project Selector Switcher -->
+        <div class="project-switcher" role="tablist">
+          <button type="button" class="proj-switch-btn active" data-project="proj-1">
+            <span class="switch-num">01</span> Creative Thinking Report
+          </button>
+          <button type="button" class="proj-switch-btn" data-project="proj-2">
+            <span class="switch-num">02</span> Data Lifecycle Video
+          </button>
+        </div>
+      </div>
+
+      <!-- PROJECT 1 VIEW -->
+      <div class="project-console active" id="proj-1">
+        <!-- Console Window Header -->
+        <div class="console-bar">
+          <div class="console-dots">
+            <span class="dot-red"></span>
+            <span class="dot-yellow"></span>
+            <span class="dot-green"></span>
+            <span class="console-path">~/scst1133/assignment-01-creative-thinking</span>
+          </div>
+          <div class="console-meta">
+            <span class="meta-pill weight">Weight: 5%</span>
+            <span class="meta-pill clo">CLO1 Aligned</span>
+          </div>
+        </div>
+
+        <div class="console-grid">
+          <!-- Left: Poster Frame & Action Links -->
+          <div class="console-preview">
+            <div class="poster-frame">
+              <img src="poster-talk1.jpg" alt="SCST1133 Creative Thinking Report Poster">
             </div>
-            <div class="project-badges">
-              <span class="badge-weight">5%</span>
-              <span class="badge-clo">CLO1 ALIGNED</span>
+
+            <div class="console-cta-group">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary full-btn">
+                <i class="fa-solid fa-file-pdf"></i> Read Full Report (PDF)
+              </a>
+              <a href="https://www.linkedin.com/in/adam-nur-haqim-abdul-mutalib-a25518445" target="_blank" rel="noopener noreferrer" class="btn btn-secondary full-btn">
+                <i class="fa-brands fa-linkedin"></i> View LinkedIn Summary
+              </a>
+            </div>
+
+            <div class="insight-banner">
+              <div class="insight-icon"><i class="fa-solid fa-brain"></i></div>
+              <div>
+                <strong>Metacognitive Takeaway</strong>
+                <p>Thinking about your own thinking reveals whether your study and coding workflows actually produce results.</p>
+              </div>
             </div>
           </div>
 
-          <div class="project-body">
-            <!-- Left Preview Column -->
-            <div class="project-media">
-              <div class="media-preview-box">
-                <img src="poster-talk1.jpg" alt="SCST1133 Creative Thinking Report Poster" class="project-thumb">
-                <a href="#" target="_blank" rel="noopener noreferrer" class="media-overlay-btn">
-                  <i class="fa-solid fa-magnifying-glass"></i> Click to read the full report
-                </a>
+          <!-- Right: Expandable Reflection Drawers -->
+          <div class="console-details">
+            <h3 class="console-project-title">Assignment 1 · Talk 1: Creative Thinking</h3>
+            <p class="console-lead">
+              Academic poster synthesis of Dr. Zahari Othman's talk (Universiti Malaya, 3 Nov 2026) exploring Higher-Order Thinking Skills (HOTS) in Computer Science &amp; Data Engineering.
+            </p>
+
+            <div class="accordion-group">
+              <div class="acc-item open">
+                <button type="button" class="acc-trigger">
+                  <span><i class="fa-solid fa-flag"></i> Contribution &amp; Purpose</span>
+                  <i class="fa-solid fa-chevron-down acc-arrow"></i>
+                </button>
+                <div class="acc-content">
+                  <p>
+                    Collaborated with Group S04–G2 to produce a structured visual report. I analyzed the four core thinking dimensions (critical, creative, mathematical, and scientific), captured talk documentation, wrote my personal learning reflection, and published key takeaways on LinkedIn.
+                  </p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-trigger">
+                  <span><i class="fa-solid fa-lightbulb"></i> Key Learning</span>
+                  <i class="fa-solid fa-chevron-down acc-arrow"></i>
+                </button>
+                <div class="acc-content">
+                  <p>
+                    Learned how combining creative framing with mathematical and scientific rigor prevents tunnel vision when diagnosing data anomalies or structuring software architectures.
+                  </p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-trigger">
+                  <span><i class="fa-solid fa-triangle-exclamation"></i> Challenge &amp; Resolution</span>
+                  <i class="fa-solid fa-chevron-down acc-arrow"></i>
+                </button>
+                <div class="acc-content">
+                  <p>
+                    Distilling an entire lecture into a single poster without text clutter required strict visual hierarchy, bulleted synthesis, and coordinated section formatting across all four team members.
+                  </p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-trigger">
+                  <span><i class="fa-solid fa-bullseye"></i> CLO1 Evidence &amp; Next Step</span>
+                  <i class="fa-solid fa-chevron-down acc-arrow"></i>
+                </button>
+                <div class="acc-content">
+                  <p>
+                    <strong>CLO1:</strong> Demonstrates foundational understanding of the Data Engineering ecosystem and professional communication. <strong>Next Step:</strong> Apply structured metacognitive reviews during algorithm design and SQL query debugging.
+                  </p>
+                </div>
               </div>
             </div>
 
-            <!-- Right Interactive Reflection Column -->
-            <div class="project-reflection">
-              <div class="reflection-heading">
-                <h4>My reflection</h4>
-                <p>Tap a topic to read each part.</p>
-              </div>
-
-              <div class="reflection-tabs" role="tablist">
-                <button type="button" class="ref-tab active" data-target="p1-contribution">
-                  <i class="fa-solid fa-flag"></i> Contribution
-                </button>
-                <button type="button" class="ref-tab" data-target="p1-learning">
-                  <i class="fa-solid fa-lightbulb"></i> Learning
-                </button>
-                <button type="button" class="ref-tab" data-target="p1-challenge">
-                  <i class="fa-solid fa-triangle-exclamation"></i> Challenge
-                </button>
-                <button type="button" class="ref-tab" data-target="p1-clo">
-                  <i class="fa-solid fa-bullseye"></i> CLO Evidence
-                </button>
-                <button type="button" class="ref-tab" data-target="p1-next">
-                  <i class="fa-solid fa-forward"></i> Next Step
-                </button>
-              </div>
-
-              <div class="reflection-panels">
-                <div class="ref-panel active" id="p1-contribution">
-                  <p>
-                    <strong>Contribution &amp; Purpose.</strong> Together with my group (S04–G2), I collaborated on an academic poster report analyzing Dr. Zahari Othman's talk on creative thinking. I contributed to the core thinking frameworks, documented event visuals, wrote my personal learning reflection, and shared key takeaways on LinkedIn to extend the discussion beyond the classroom.
-                  </p>
-                </div>
-
-                <div class="ref-panel" id="p1-learning">
-                  <p>
-                    <strong>Key Learning.</strong> I learned how critical, creative, mathematical, and scientific thinking work together in Data Engineering—helping us question assumptions, frame problems clearly, and evaluate whether our study and coding strategies actually produce results.
-                  </p>
-                </div>
-
-                <div class="ref-panel" id="p1-challenge">
-                  <p>
-                    <strong>Challenge &amp; Resolution.</strong> Condensing a rich industry talk into a clean, scannable visual poster without overcrowding text required strict layout hierarchy and concise synthesis across all four group members.
-                  </p>
-                </div>
-
-                <div class="ref-panel" id="p1-clo">
-                  <p>
-                    <strong>CLO1 Alignment.</strong> Demonstrates awareness of the Data Engineering ecosystem, foundational thinking dimensions, and professional communication through academic reporting and public knowledge sharing.
-                  </p>
-                </div>
-
-                <div class="ref-panel" id="p1-next">
-                  <p>
-                    <strong>Next Step.</strong> Apply structured metacognitive check-ins during algorithm design, SQL query optimization, and group software deliverables throughout the semester.
-                  </p>
-                </div>
-              </div>
-
-              <!-- Callout Box -->
-              <div class="callout-box">
-                <span class="callout-pill">Fun fact</span>
-                <p>
-                  <strong>Metacognition</strong> is simply thinking about your own thinking—it tells you whether the way you're studying (or coding!) is actually working.
-                </p>
-              </div>
-
-              <!-- Tags & Action Buttons -->
-              <div class="project-tags">
+            <div class="console-footer-meta">
+              <div class="tag-row">
                 <span>#Metacognition</span>
                 <span>#CreativeThinking</span>
                 <span>#HOTS</span>
               </div>
-
-              <div class="project-actions">
-                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                  <i class="fa-solid fa-file-pdf"></i> View Report (PDF)
-                </a>
-                <a href="https://www.linkedin.com/in/adam-nur-haqim-abdul-mutalib-a25518445" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                  <i class="fa-brands fa-linkedin"></i> My LinkedIn Post <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-              </div>
-
-              <p class="source-credits">
-                <strong>Source credits:</strong> Talk by Dr Zahari Othman (Universiti Malaya), 3 November 2026. Report by Group S04–G2: Adam Nur Haqim Abdul Mutalib, Alya Faqihah Ahmad Firdaus, Beh Yi Chen, and Nurul Aliyyah Maisarah binti Zainudin.
+              <p class="credits-line">
+                <strong>Credits:</strong> Group S04–G2 (Adam Nur Haqim, Alya Faqihah, Beh Yi Chen, Nurul Aliyyah Maisarah).
               </p>
             </div>
           </div>
-        </article>
-
-        <!-- PROJECT 2: Video - Data Engineering Lifecycle -->
-        <article class="project-card project-featured">
-          <div class="project-header">
-            <div class="project-title-group">
-              <span class="status-dot"></span>
-              <h3>VIDEO: DATA ENGINEERING LIFECYCLE</h3>
-            </div>
-            <div class="project-badges">
-              <span class="badge-weight">8%</span>
-              <span class="badge-clo">CLO2 ALIGNED</span>
-            </div>
-          </div>
-
-          <div class="project-body">
-            <!-- Left Video Preview Column -->
-            <div class="project-media">
-              <div class="media-preview-box video-box">
-                <img src="video-lifecycle.jpg" alt="Data Engineering Lifecycle Video Thumbnail" class="project-thumb">
-                <a href="#" target="_blank" rel="noopener noreferrer" class="play-circle" aria-label="Watch Video">
-                  <i class="fa-solid fa-play"></i>
-                </a>
-                <span class="duration-badge"><i class="fa-regular fa-clock"></i> Up to 5 min · 1 case study</span>
-              </div>
-
-              <div class="callout-box compact-callout">
-                <span class="callout-pill">The big picture</span>
-                <p class="pipeline-flow">
-                  Ingestion &rarr; Storage &rarr; Transformation &rarr; Validation &rarr; Analytics
-                </p>
-              </div>
-
-              <div class="project-actions">
-                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                  <i class="fa-brands fa-youtube"></i> Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-              </div>
-            </div>
-
-            <!-- Right Interactive Reflection Column -->
-            <div class="project-reflection">
-              <div class="reflection-heading">
-                <h4>My reflection</h4>
-                <p>Tap a topic to read each part.</p>
-              </div>
-
-              <div class="reflection-tabs" role="tablist">
-                <button type="button" class="ref-tab active" data-target="p2-contribution">
-                  <i class="fa-solid fa-flag"></i> Contribution
-                </button>
-                <button type="button" class="ref-tab" data-target="p2-learning">
-                  <i class="fa-solid fa-lightbulb"></i> Learning
-                </button>
-                <button type="button" class="ref-tab" data-target="p2-challenge">
-                  <i class="fa-solid fa-triangle-exclamation"></i> Challenge
-                </button>
-                <button type="button" class="ref-tab" data-target="p2-clo">
-                  <i class="fa-solid fa-bullseye"></i> CLO Evidence
-                </button>
-                <button type="button" class="ref-tab" data-target="p2-next">
-                  <i class="fa-solid fa-forward"></i> Next Step
-                </button>
-              </div>
-
-              <div class="reflection-panels">
-                <div class="ref-panel active" id="p2-contribution">
-                  <p>
-                    <strong>Contribution &amp; Purpose.</strong> With my group (S04–G2), I helped produce a concise video under five minutes explaining the end-to-end data engineering lifecycle through a single real-world case study, showing how raw data moves from ingestion to analytics in a clear, beginner-friendly flow.
-                  </p>
-                </div>
-
-                <div class="ref-panel" id="p2-learning">
-                  <p>
-                    <strong>Key Learning.</strong> Breaking down a pipeline into distinct stages highlighted why data validation and schema consistency are critical before downstream analytics or dashboards can be trusted.
-                  </p>
-                </div>
-
-                <div class="ref-panel" id="p2-challenge">
-                  <p>
-                    <strong>Challenge &amp; Resolution.</strong> Keeping technical explanations accurate while staying within the 5-minute limit required scripting tight transitions and pairing each stage with a concrete real-life analogy.
-                  </p>
-                </div>
-
-                <div class="ref-panel" id="p2-clo">
-                  <p>
-                    <strong>CLO2 Alignment.</strong> Illustrates end-to-end data lifecycle concepts—connecting ingestion, storage, transformation, validation, and analytics to practical system architecture.
-                  </p>
-                </div>
-
-                <div class="ref-panel" id="p2-next">
-                  <p>
-                    <strong>Next Step.</strong> Build a hands-on Python and SQL ETL mini-pipeline that implements automated validation checks on a live dataset.
-                  </p>
-                </div>
-              </div>
-
-              <p class="source-credits">
-                <strong>Source credits:</strong> Video created by Group S04–G2 for SCST1133 Data Engineering Ecosystem.
-              </p>
-            </div>
-          </div>
-        </article>
-
+        </div>
       </div>
-    </div>
-  </section>
+
+      <!-- PROJECT 2 VIEW -->
+      <div class="project-console" id="proj-2">
+        <!-- Console Window Header -->
+        <div class="console-bar">
+          <div class="console-dots">
+            <span class="dot-red"></span>
+            <span class="dot-yellow"></span>
+            <span class="dot-green"></span>
+            <span class="console-path">~/scst1133/video-data-engineering-lifecycle</span>
+          </div>
+          <div class="console-meta">
+            <span class="meta-pill weight">Weight: 8%</span>
+            <span class="meta-pill clo">CLO2 Aligned</span>
+          </div>
+        </div>
+
+        <div class="console-grid">
+          <!-- Left: Video Frame & Pipeline Flow -->
+          <div class="console-preview">
+            <div class="poster-frame video-frame">
+              <img src="video-lifecycle.jpg" alt="Data Engineering Lifecycle Video Thumbnail">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="center-play-btn" aria-label="Watch Video on YouTube">
+                <i class="fa-solid fa-play"></i>
+              </a>
+              <span class="video-tag">Under 5 Min · 1 Case Study</span>
+            </div>
+
+            <div class="console-cta-group">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary full-btn">
+                <i class="fa-brands fa-youtube"></i> Watch Case Study on YouTube
+              </a>
+            </div>
+
+            <!-- Visual 5-Stage Pipeline Architecture Strip -->
+            <div class="pipeline-architecture">
+              <span class="arch-label">End-to-End Pipeline Flow</span>
+              <div class="arch-nodes">
+                <span>Ingestion</span>
+                <i class="fa-solid fa-arrow-right"></i>
+                <span>Storage</span>
+                <i class="fa-solid fa-arrow-right"></i>
+                <span>Transform</span>
+                <i class="fa-solid fa-arrow-right"></i>
+                <span>Validation</span>
+                <i class="fa-solid fa-arrow-right"></i>
+                <span>Analytics</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Expandable Reflection Drawers
   <!-- Experience / Education Section -->
   <section id="experience" class="section">
     <div class="section-frame">
