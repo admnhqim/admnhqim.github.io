@@ -990,6 +990,92 @@ footer {
   }
 }
 /* =========================================
+   Course Reflection Section (3-Column Grid)
+   ========================================= */
+
+.reflection-section-header {
+  margin-bottom: 1.5rem;
+}
+
+.section-kicker {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-cyan);
+  margin-bottom: 0.45rem;
+}
+
+.reflection-main-title {
+  font-size: 1.85rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-main);
+  line-height: 1.2;
+  margin-bottom: 0.35rem;
+}
+
+.reflection-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.reflection-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.1rem;
+  align-items: stretch;
+}
+
+.course-ref-card {
+  background: linear-gradient(155deg, rgba(15, 24, 44, 0.94), rgba(9, 14, 26, 0.98));
+  border: 1px solid var(--border-indigo);
+  border-radius: 12px;
+  padding: 1.45rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4), 0 0 18px var(--indigo-glow);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.course-ref-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-cyan);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55), 0 0 22px var(--cyan-glow);
+}
+
+.ref-number {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--accent-cyan);
+  margin-bottom: 1.1rem;
+  letter-spacing: 0.02em;
+}
+
+.course-ref-card h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 0.65rem;
+}
+
+.course-ref-card p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 820px) {
+  .reflection-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reflection-main-title {
+    font-size: 1.5rem;
+  }
+}
+/* =========================================
    Interactive 16:10 Photo Slider
    ========================================= */
 
